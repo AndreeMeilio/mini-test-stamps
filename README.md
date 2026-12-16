@@ -71,7 +71,7 @@ Pastikan software berikut telah terpasang:
 Jalankan perintah berikut:
 
 ```bash
-./gradlew -PmainClass=com.andreemeilioc.SmallProgram
+./gradlew run -PmainClass=com.andreemeilioc.SmallProgram
 ```
 
 ### Menjalankan Weather Forecast
@@ -79,7 +79,7 @@ Jalankan perintah berikut:
 Jalankan perintah berikut:
 
 ```bash
-./gradlew -PmainClass=com.andreemeilioc.WeatherForecast
+./gradlew run -PmainClass=com.andreemeilioc.WeatherForecast
 ```
 
 ## Dependency Tambahan
